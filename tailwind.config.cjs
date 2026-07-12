@@ -55,16 +55,15 @@ animation: {
         },
     extend: {
       colors: {
-        black:"#1e1e1e",
-        white:"#e7e7d8",
-        eagle:"#afac95",
-        carrot:"#ea4125",
-
-
+        black: "#191816",
+        white: "#eceadf",
+        mist: "#c7c4b4",
+        eagle: "#9a9784",
+        carrot: "#ea4125",
       },
       fontFamily: {
         sans: ["Inter", ...defaultTheme.fontFamily.sans],
-display: ["Basement", ...defaultTheme.fontFamily.sans],
+        display: ["Inter", ...defaultTheme.fontFamily.sans],
       },
     },
   },

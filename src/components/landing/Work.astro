@@ -21,13 +21,13 @@
         <div class="md:col-span-8">
           <div class="max-w-3xl space-y-5 text-justify hyphens-auto">
             <p class="text-mist text-base leading-relaxed">
-              The distribution center ran on paper. A pick batch printed out, went to the floor, and came back when it was done. No one could see where a batch was or who had it. Pickers walked the same shelf three times for three orders. Serial numbers got scanned at a desk after the fact, so the system never knew what actually left the building until later.
+              The distribution center ran on paper. A pick batch printed out, went to the floor, and came back when it was done. No one could see where a batch was or who had it. Pickers walked the same shelf three times for three orders. Serial numbers got scanned at a desk after the fact, so the system never knew what actually left the building until later. The inaccurate manifests it produced drove carrier adjustment fees projected at a minimum of $200K a year.
             </p>
             <p class="text-mist text-base leading-relaxed">
               I led the build that replaced it and owned the entire React iPad app. Pickers work off a real-time status board now. They scan the location to confirm position, scan the item to confirm it's right, and get an audible beep on success or a different tone on error. Serials are captured at the shelf. Pick Groups combine orders that share locations so a route gets walked once instead of three times.
             </p>
             <p class="text-mist text-base leading-relaxed">
-              The system captures accurate shipment data at pick time so declared packages match physical reality, cutting the carrier dimension-and-weight adjustment fees that inaccurate manifests were driving.
+              The system captures accurate shipment data at pick time so declared packages match physical reality. That removes the carrier dimension-and-weight adjustment fees inaccurate manifests were driving. That is the immediate win, not the full benefit.
             </p>
             <p class="text-mist text-base leading-relaxed">
               Stack: React frontend on iPads with Bluetooth scanners, an ASP.NET Core 8 pass-through API, stored-proc-driven SQL Server, integrated with the ERP as the system of record. This was a multi-engineer build; I owned the frontend end to end and several read-only endpoints, and worked alongside the engineer who owned the backend and ERP integration.

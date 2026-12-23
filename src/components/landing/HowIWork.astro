@@ -10,13 +10,13 @@
         <div class="md:col-span-8">
           <div class="max-w-3xl space-y-5 text-justify hyphens-auto">
             <p class="text-mist text-base leading-relaxed">
-              I build with AI agents and stay in control of what ships. In my Sonance work I run a three-agent setup in Cursor with a defined routing discipline: one agent for the React frontend, one for the C# API, and a separate controlled path for database work. Every production database change goes through a transaction-wrapped validation and an explicit manual step before it touches prod. I read stored-proc bodies against source before proposing changes.
+              I build with AI agents and stay in control of what ships. I use Claude Code to trace problems and draft changes across the React frontend, the C# API and SQL Server. Every production database change goes through a transaction-wrapped validation and an explicit manual step before it touches prod. I read stored-proc bodies against source before proposing changes.
             </p>
             <p class="text-mist text-base leading-relaxed">
               The agents trace and draft. I diagnose and approve. The non-obvious calls come from investigation, not model output. When a data-write feature had been silently failing for months, I traced it across all three layers to a routing and configuration issue hidden by a swallowed error, fixed it, and added a review workflow.
             </p>
             <p class="text-mist text-base leading-relaxed">
-              The routing rules, conventions, and database safety harness are documents I wrote. That's the difference between building with AI and vibecoding.
+              I wrote the conventions and the database safety process myself. That's the difference between building with AI and vibecoding.
             </p>
           </div>
         </div>
